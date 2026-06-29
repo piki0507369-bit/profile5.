@@ -1,0 +1,65 @@
+@charset "UTF-8";
+.dream{
+    background-color: #ffed58;
+    clip-path: polygon(0 0, 100% 10%, 100% 90%, 0 100%);
+    padding: 100px 0;
+    margin-bottom: 40px;
+}
+.dream .item{
+    display: flex;
+    align-items:center;
+    justify-content: space-between;
+}
+.dream-title {
+  text-align: center;
+  text-decoration: underline;
+  margin-bottom: 50px;
+}
+.dream .item .img{
+    width: 55%;
+    margin-right:5%;
+}
+.dream .item .img img{
+    width: 100%;   
+}
+.dream .item .text{
+    width: 40%;
+}
+.dream .item .text .title{
+    font-size: 22px;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
+.dream .item .text .description{
+    line-height: 1.8;
+}
+/* スマホ対応 */
+@media screen and (max-width: 768px) {
+
+.dream {
+    padding: 60px 0;
+    clip-path: none;
+}
+
+.dream .item {
+        flex-direction: column;
+}
+.dream .item .img {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 20px;
+}
+
+.dream .item .text {
+    width: 100%;
+    text-align: center;
+}
+.dream .item .text .title {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.dream .item .text .description {
+    text-align: left;
+}
+}
